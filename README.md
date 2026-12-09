@@ -133,6 +133,7 @@ I like building small gadgets — the fun kind that quietly make my life easier.
   <a href="https://github.com/sssstf0rest/Open-Bookmarks-in-New-Tab"><strong>Open-Bookmarks-in-New-Tab</strong></a><br>
   <sub>A Lightweight Chrome extension that opens bookmarks in a new tab without navigating the current page. Supports English and Chinese (EN|CH)</sub><br><br>
   <a href="https://chromewebstore.google.com/detail/kklcekgmidaafmelbbbmmgcfgfigghmo"><img src="https://img.shields.io/chrome-web-store/v/kklcekgmidaafmelbbbmmgcfgfigghmo?style=flat-square&amp;labelColor=1b1f23&amp;label=Web%20Store&amp;color=4285f4&amp;logo=googlechrome&amp;logoColor=white" alt="Web Store" /></a>
+  <a href="https://chromewebstore.google.com/detail/kklcekgmidaafmelbbbmmgcfgfigghmo"><img src="https://img.shields.io/chrome-web-store/users/kklcekgmidaafmelbbbmmgcfgfigghmo?style=flat-square&amp;labelColor=1b1f23&amp;label=Users&amp;color=34a853&amp;logo=googlechrome&amp;logoColor=white" alt="Users" /></a>
   <a href="https://chromewebstore.google.com/detail/kklcekgmidaafmelbbbmmgcfgfigghmo"><img src="https://img.shields.io/chrome-web-store/stars/kklcekgmidaafmelbbbmmgcfgfigghmo?style=flat-square&amp;labelColor=1b1f23&amp;label=Rating&amp;color=fbbc05" alt="Rating" /></a>
   <a href="https://github.com/sssstf0rest/Open-Bookmarks-in-New-Tab/stargazers"><img src="https://img.shields.io/github/stars/sssstf0rest/Open-Bookmarks-in-New-Tab?style=flat-square&amp;labelColor=1b1f23&amp;color=f7b93e&amp;logo=github" alt="Stars" /></a>
   <a href="https://github.com/sssstf0rest/Open-Bookmarks-in-New-Tab/forks"><img src="https://img.shields.io/github/forks/sssstf0rest/Open-Bookmarks-in-New-Tab?style=flat-square&amp;labelColor=1b1f23&amp;color=6e7681&amp;logo=github" alt="Forks" /></a>
@@ -222,21 +223,12 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <a href="https://github.com/xcontcom"><sub><b>Serhii Herasymov</b></sub></a>
     </td>
     <td align="center">
-      <a href="https://github.com/aza-ali">
-        <img src="https://avatars.githubusercontent.com/u/63417797?v=4&s=100" width="80" alt="aza-ali" />
-      </a>
-      <br />
-      <a href="https://github.com/aza-ali"><sub><b>Aza</b></sub></a>
-    </td>
-    <td align="center">
       <a href="https://github.com/rahuloraj">
         <img src="https://avatars.githubusercontent.com/u/119727688?v=4&s=100" width="80" alt="rahuloraj" />
       </a>
       <br />
       <a href="https://github.com/rahuloraj"><sub><b>Rahul Raj</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/shahidazam2020-oss">
         <img src="https://avatars.githubusercontent.com/u/242987063?v=4&s=100" width="80" alt="shahidazam2020-oss" />
@@ -244,6 +236,8 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/shahidazam2020-oss"><sub><b>Shahid Azam</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/md-abu-kayser">
         <img src="https://avatars.githubusercontent.com/u/67516307?v=4&s=100" width="80" alt="md-abu-kayser" />
@@ -266,21 +260,12 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <a href="https://github.com/kpopdev"><sub><b>Kyla</b></sub></a>
     </td>
     <td align="center">
-      <a href="https://github.com/salikhussain71-code">
-        <img src="https://avatars.githubusercontent.com/u/271632164?v=4&s=100" width="80" alt="salikhussain71-code" />
-      </a>
-      <br />
-      <a href="https://github.com/salikhussain71-code"><sub><b>Salik Hussain</b></sub></a>
-    </td>
-    <td align="center">
       <a href="https://github.com/MahdiKordian">
         <img src="https://avatars.githubusercontent.com/u/314552004?v=4&s=100" width="80" alt="MahdiKordian" />
       </a>
       <br />
       <a href="https://github.com/MahdiKordian"><sub><b>Mahdi Kordian</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/arielshakaramiro">
         <img src="https://avatars.githubusercontent.com/u/217843780?v=4&s=100" width="80" alt="arielshakaramiro" />
@@ -295,6 +280,8 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/ipqwery"><sub><b>IPQuery</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/bludnic">
         <img src="https://avatars.githubusercontent.com/u/25831507?v=4&s=100" width="80" alt="bludnic" />
@@ -323,8 +310,6 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/Krishnasaini0001"><sub><b>Krishna Saini</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/shivam01112">
         <img src="https://avatars.githubusercontent.com/u/220692565?v=4&s=100" width="80" alt="shivam01112" />
@@ -339,6 +324,8 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/RanjbarMohammad-1"><sub><b>Mohammad Ranjbar</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/omartelo">
         <img src="https://avatars.githubusercontent.com/u/125408621?v=4&s=100" width="80" alt="omartelo" />
@@ -367,10 +354,24 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/samuelc-01"><sub><b>dev</b></sub></a>
     </td>
+    <td align="center">
+      <a href="https://github.com/sakshamsharma9927729250-beep">
+        <img src="https://avatars.githubusercontent.com/u/225564402?v=4&s=100" width="80" alt="sakshamsharma9927729250-beep" />
+      </a>
+      <br />
+      <a href="https://github.com/sakshamsharma9927729250-beep"><sub><b>Saksham Sharma</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/OmarMostafaAbdou">
+        <img src="https://avatars.githubusercontent.com/u/142801875?v=4&s=100" width="80" alt="OmarMostafaAbdou" />
+      </a>
+      <br />
+      <a href="https://github.com/OmarMostafaAbdou"><sub><b>OmarMostafa</b></sub></a>
+    </td>
   </tr>
 </table>
 
-<sub>Showing 24 of 33 followers.</sub>
+<sub>Showing 24 of 31 followers.</sub>
 <!--END_SECTION:top-followers-->
 
 </div>
