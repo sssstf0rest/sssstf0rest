@@ -220,18 +220,18 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <a href="https://github.com/xcontcom"><sub><b>Serhii Herasymov</b></sub></a>
     </td>
     <td align="center">
-      <a href="https://github.com/rahuloraj">
-        <img src="https://avatars.githubusercontent.com/u/119727688?v=4&s=100" width="80" alt="rahuloraj" />
-      </a>
-      <br />
-      <a href="https://github.com/rahuloraj"><sub><b>Rahul Raj</b></sub></a>
-    </td>
-    <td align="center">
       <a href="https://github.com/shahidazam2020-oss">
         <img src="https://avatars.githubusercontent.com/u/242987063?v=4&s=100" width="80" alt="shahidazam2020-oss" />
       </a>
       <br />
       <a href="https://github.com/shahidazam2020-oss"><sub><b>Shahid Azam</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/rahuloraj">
+        <img src="https://avatars.githubusercontent.com/u/119727688?v=4&s=100" width="80" alt="rahuloraj" />
+      </a>
+      <br />
+      <a href="https://github.com/rahuloraj"><sub><b>Rahul Raj</b></sub></a>
     </td>
   </tr>
   <tr>
