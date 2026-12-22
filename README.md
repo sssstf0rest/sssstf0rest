@@ -257,13 +257,6 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <a href="https://github.com/CharlesCreativeContent"><sub><b>Shawn Charles</b></sub></a>
     </td>
     <td align="center">
-      <a href="https://github.com/kpopdev">
-        <img src="https://avatars.githubusercontent.com/u/28566705?v=4&s=100" width="80" alt="kpopdev" />
-      </a>
-      <br />
-      <a href="https://github.com/kpopdev"><sub><b>Kyla</b></sub></a>
-    </td>
-    <td align="center">
       <a href="https://github.com/MahdiKordian">
         <img src="https://avatars.githubusercontent.com/u/314552004?v=4&s=100" width="80" alt="MahdiKordian" />
       </a>
@@ -277,8 +270,6 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/arielshakaramiro"><sub><b>ArielShakaramiro</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/ipqwery">
         <img src="https://avatars.githubusercontent.com/u/188051590?v=4&s=100" width="80" alt="ipqwery" />
@@ -286,6 +277,8 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/ipqwery"><sub><b>IPQuery</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/bludnic">
         <img src="https://avatars.githubusercontent.com/u/25831507?v=4&s=100" width="80" alt="bludnic" />
@@ -321,8 +314,6 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/shivam01112"><sub><b>Shivam Singh Negi</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/RanjbarMohammad-1">
         <img src="https://avatars.githubusercontent.com/u/72128106?v=4&s=100" width="80" alt="RanjbarMohammad-1" />
@@ -330,6 +321,8 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/RanjbarMohammad-1"><sub><b>Mohammad Ranjbar</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/omartelo">
         <img src="https://avatars.githubusercontent.com/u/125408621?v=4&s=100" width="80" alt="omartelo" />
@@ -365,10 +358,17 @@ I like building small gadgets — the fun kind that quietly make my life easier.
       <br />
       <a href="https://github.com/sakshamsharma9927729250-beep"><sub><b>Saksham Sharma</b></sub></a>
     </td>
+    <td align="center">
+      <a href="https://github.com/OmarMostafaAbdou">
+        <img src="https://avatars.githubusercontent.com/u/142801875?v=4&s=100" width="80" alt="OmarMostafaAbdou" />
+      </a>
+      <br />
+      <a href="https://github.com/OmarMostafaAbdou"><sub><b>OmarMostafa</b></sub></a>
+    </td>
   </tr>
 </table>
 
-<sub>Showing 24 of 32 followers.</sub>
+<sub>Showing 24 of 31 followers.</sub>
 <!--END_SECTION:top-followers-->
 
 </div>
